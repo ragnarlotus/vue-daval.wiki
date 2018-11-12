@@ -13,23 +13,33 @@ In your code just add the rules per data path that you want to validate and wher
 ``` html
 <form @submit.prevent="doLogin">
    <input v-model="login.email">
-   <div v-show="$vd.login.email.$error" class="invalid-feedback">{{ $vd.login.email.$error }}</div>
+   <div v-show="$vd.login.email.$error" class="invalid-feedback">
+      {{ $vd.login.email.$error }}
+   </div>
 
    <input type="password" v-model="login.password">
-   <div v-show="$vd.login.password.$error" class="invalid-feedback">{{ $vd.login.password.$error }}</div>
+   <div v-show="$vd.login.password.$error" class="invalid-feedback">
+      {{ $vd.login.password.$error }}
+   </div>
 
    <button type="submit">Login</button>
 </form>
 
 <form @submit.prevent="doRegister">
    <input v-model="register.alias">
-   <div v-show="$vd.register.alias.$error" class="invalid-feedback">{{ $vd.register.alias.$error }}</div>
+   <div v-show="$vd.register.alias.$error" class="invalid-feedback">
+      {{ $vd.register.alias.$error }}
+   </div>
 
    <input type="email" v-model="register.email">
-   <div v-show="$vd.register.email.$error" class="invalid-feedback">{{ $vd.register.email.$error }}</div>
+   <div v-show="$vd.register.email.$error" class="invalid-feedback">
+      {{ $vd.register.email.$error }}
+   </div>
 
    <input type="password" v-model="register.password">
-   <div v-show="$vd.register.password.$error" class="invalid-feedback">{{ $vd.register.password.$error }}</div>
+   <div v-show="$vd.register.password.$error" class="invalid-feedback">
+      {{ $vd.register.password.$error }}
+   </div>
 
    <button type="submit">Register</button>
 </form>
