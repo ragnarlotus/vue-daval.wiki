@@ -3,6 +3,30 @@ Paths are reached through the shorthand variable `$vd` in the component.
 ### Validating
 To validate a defined path use that path and call `$validate` which will return a promise.
 
+Giving the following data structure:
+``` javascript
+data: () => ({
+   owner: {
+      name: undefined,
+      email: undefined
+   },
+
+   phones: [
+      '123456789',
+      '987654321'
+   ],
+
+   addressBook: [{
+      name: 'name 1',
+      addres: 'addres 1'
+
+   }, {
+      name: 'name 1',
+      addres: 'addres 1'
+   }]
+})
+```
+
 To validate just the owner data we would use:
 
 ``` javascript
