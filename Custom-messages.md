@@ -17,6 +17,21 @@ vdRules: {
 }
 ```
 
+### With defined message
+
+You can define a message a path to be more specific.
+
+``` javascript
+vdRules: {
+   address: {
+      required: true,
+      minlen: 5,
+      field: 'Address',
+      message: 'This will be a specific message'
+   }
+}
+```
+
 ### With own validators
 
 If you have defined your own validators you can also add your messages to the already built ones.
