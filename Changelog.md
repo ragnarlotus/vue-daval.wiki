@@ -7,7 +7,7 @@ You can add you own validators and messages.
 
 It also validates computed values.
 
-Custom rules now just return true, false, or an error message.
+Custom rules now just return `true`, `false`, or an error message.
 
 You can use links to concat validations.
 
@@ -19,7 +19,7 @@ Error messages more customizable.
 
 Clever dynamic data handling.
 
-Added options: validateOnType, skipValidationsOnError and skipRulesOnError.
+Added options: `validateOnType`, `skipValidationsOnError` and `skipRulesOnError`.
 
 Added path properties:
 * $validated
