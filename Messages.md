@@ -1,4 +1,4 @@
-The defined messages are:
+### Defined messages
 
 | Rule | Message |
 |------|---------|
@@ -15,3 +15,13 @@ The defined messages are:
 | isnot | Must not be {rule} |
 | isin | Must be one of {rule} |
 | undefined | Undefined error |
+
+### Variables
+The variables are elements that will be replaced in the message and are representend like `{varName}`.
+
+The available variables are:
+
+| Name | Description |
+|------|-------------|
+| field | Will be replaced with the field name and you can customize this with a `field: 'name'` in rules |
+| rule | Will be replaced with the rule name |
