@@ -42,6 +42,8 @@ vdRules: {
 ```
 
 ### Validations
+Paths are reached through the shorthand variable `$vd` in the component.
+
 To validate a defined path use that path and call `$validate` which will return a promise.
 
 To validate just the owner data we would use:
