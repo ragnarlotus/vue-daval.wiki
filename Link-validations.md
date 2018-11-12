@@ -8,7 +8,7 @@ The are three types of links:
 |------|-------------|
 | links | It validates the defined path |
 | linksThen | Will validate the defined path only if the validation succeds |
-| LinksCatch | Will validate the defined path only when the validation has an error |
+| linksCatch | Will validate the defined path only when the validation has an error |
 
 Example:
 
