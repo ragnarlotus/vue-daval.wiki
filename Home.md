@@ -41,7 +41,6 @@ npm install --save vue-daval
    <input v-model="register.alias">
    <input type="email" v-model="register.email">
    <input type="password" v-model="register.password">
-   <input type="password" v-model="register.passwordRepeat">
 
    <button type="submit">Register</button>
 </form>
@@ -62,8 +61,7 @@ export default {
       register: {
          alias: undefined,
          email: undefined,
-         password: undefined,
-         passwordRepeat: undefined
+         password: undefined
       }
    }),
 
@@ -80,8 +78,7 @@ export default {
          email: { required: true, type: 'email', checkEmail: (email) => {
             return this.$http.post('/users/check/email', { email: email });
          }},
-         password: { required: true, minlen: 5, linksThen: 'register.passwordRepeat' },
-         passwordRepeat: { required: true, equals: 'register.password' }
+         password: { required: true, minlen: 5 }
       }
    },
 
