@@ -108,7 +108,7 @@ export default {
 
 Weight is just 40 KB so is pretty light and is tweaked to be as fast as possible keeping code readability, developed with ES6 syntax and built with Vue CLI 3.
 
-## Included validations
+## Included validatiors
 
 * Type: check the type of value, supporting boolean, number, integer, float, string, url, email and date.
 * Required: check if value is empty.
