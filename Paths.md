@@ -1,49 +1,6 @@
-### Definitions
-To define the rules of each data path you must include `vdRules` in your component, imitating the data path.
-
-The array elements will take rules defined for the array.
-
-Example:
-``` javascript
-data: () => ({
-   owner: {
-      name: undefined,
-      email: undefined
-   },
-
-   phones: [
-      '123456789',
-      '987654321'
-   ],
-
-   addressBook: [{
-      name: 'name 1',
-      addres: 'addres 1'
-
-   }, {
-      name: 'name 1',
-      addres: 'addres 1'
-   }]
-}),
-
-vdRules: {
-   owner: {
-      name: { required: true, minlen: 4 },
-      email: { type: 'email' }
-   },
-
-   phones: { required: true, minlen: 9 },
-
-   addressBook: {
-      name: { required: true },
-      addres: { required: true, minlen: 10 }
-   }
-}
-```
-
-### Validations
 Paths are reached through the shorthand variable `$vd` in the component.
 
+### Validating
 To validate a defined path use that path and call `$validate` which will return a promise.
 
 To validate just the owner data we would use:
