@@ -65,3 +65,4 @@ vdRules: {
 | isin | Check if value is in a string or one element of an array |
 
 ### Dynamic rules
+If a rule depends on other factors, you can pass a function to the rule that will be run to determine the rule application.
