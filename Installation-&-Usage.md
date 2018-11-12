@@ -7,8 +7,19 @@ npm install --save vue-daval
 ```
 
 ## Usage
+VueDaval is a mixin, so as such it has to be declared in your component.
 
-In your code just add the rules per data path that you want to validate and where you want to display the errors.
+``` javascript
+import VueDaval from 'vue-daval';
+
+export default {
+   mixins: [ VueDaval ],
+
+   ...
+}
+```
+
+Now in your code add the rules per data path that you want to validate and where you want to display the errors.
 
 ``` html
 <form @submit.prevent="doLogin">
