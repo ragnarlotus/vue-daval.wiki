@@ -3,6 +3,8 @@ Paths are reached through the shorthand variable `$vd` in the component.
 ### Validating
 To validate a defined path use that path and call `$validate` which will return a promise.
 
+**Remember that promises must have resolve and reject functions.**
+
 Giving the following data structure:
 ``` javascript
 data: () => ({
