@@ -1,3 +1,6 @@
+## 2.0.3
+Fixed required validator and npm dependencies
+
 ## 2.0.0
 Validating now uses promises instead of passing callbacks as parameters.
 
