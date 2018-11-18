@@ -1,4 +1,4 @@
-## 2.0.5
+## 2.0.6
 Fixed minor issues in validators and npm dependencies
 
 ## 2.0.0
