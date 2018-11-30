@@ -1,5 +1,6 @@
-## 2.0.6
-Fixed minor issues in validators and npm dependencies
+## 2.0.7
+Fixed minor issues and npm dependencies.
+Added tests, current coverage 81.73%
 
 ## 2.0.0
 Validating now uses promises instead of passing callbacks as parameters.
