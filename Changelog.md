@@ -1,5 +1,6 @@
 ## 2.0.7
 Fixed minor issues and npm dependencies.
+
 Added tests, current coverage 81.73%
 
 ## 2.0.0
