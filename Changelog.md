@@ -1,6 +1,6 @@
-## 2.0.7
+## 2.0.8
 Fixed minor issues and npm dependencies.  
-Added tests, current coverage 81.73%
+Added tests, current coverage 100%
 
 ## 2.0.0
 Validating now uses promises instead of passing callbacks as parameters.  
