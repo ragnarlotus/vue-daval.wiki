@@ -2,7 +2,7 @@
 
 [Changelog](https://github.com/deulos/vue-daval/wiki/Changelog)
 
-[Installation & Usage](https://github.com/deulos/vue-daval/wiki/Installation-and-Usage)
+[Installation & Usage](https://github.com/deulos/vue-daval/wiki/Installation-&-usage)
 
 [Configuration](https://github.com/deulos/vue-daval/wiki/Configuration)
 
