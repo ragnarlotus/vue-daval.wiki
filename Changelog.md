@@ -1,4 +1,4 @@
-## 2.0.8
+## 2.0.9
 Fixed minor issues and npm dependencies.  
 Added tests, current coverage 100%
 
