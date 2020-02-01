@@ -1,9 +1,9 @@
 ### In a custom rule
 
-In a custom rule you, when the result is not valid, you can return a string, that will be the error message returned.
+In a custom rule, when the result is not valid, you can return a string, that will be the error message returned.
 
 Example:
-``` javascript
+``` js
 vdRules: {
    address: {
       field: 'Address',
@@ -19,9 +19,9 @@ vdRules: {
 
 ### With defined message
 
-You can define a message a path to be more specific.
+You can define a message for a path to be more specific.
 
-``` javascript
+``` js
 vdRules: {
    address: {
       required: true,
@@ -36,9 +36,9 @@ vdRules: {
 
 If you have defined your own validators you can also add your messages to the already built ones.
 
-To do so define the messages the follofing way in you component.
+To do so define the messages the following way in you component.
 
-``` javascript
+``` js
 vdMessages: {
    customValidator: 'This is not a valid {rule}',
    myOtherValidator: '{field} has wrong value for {rule}'
